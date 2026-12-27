@@ -1,0 +1,23 @@
+# Daily AI News Summary
+
+### [2026-12-26]
+- [Announcement for the 12th International Conference on Artificial Intelligence and Applications (AI 2026), focusing on self-supervised learning, neuro-symbolic reasoning, and practical industry applications.](https://conferenceinc.net/event/12th-international-conference-artificial-intelligence-applications-ai-dubai-2026)
+- [Discussion on intelligent automation and the explosive growth of robotic process automation (RPA) featuring UiPath's India MD, Rajeev Mittal.](https://www.ima-india.com/ceort/index.html)
+- [Listings for upcoming academic sessions featuring AI-powered computer vision for smart agriculture and healthcare applications at NIT Warangal.](https://nitw.ac.in/department/phy)
+- [Overview of a smart factory implementation using IoT sensors and AI-driven predictive maintenance to reduce equipment downtime by 45%.](https://nexorydevelop.com/blog-detail-4.html)
+- [Call for papers and registration details for the International Conference on Robotics, Automation and Artificial Intelligence (ICRAAI) in Skopje.](https://www.conferenceineurope.org/event-icraai-skopje-macedonia-dec-2026-1960200)
+- [Directory page highlighting upcoming Artificial Intelligence conferences and networking events in Istanbul.](https://conferenceineurope.net/artificial-intelligence/turkey/istanbul/december)
+- [Defense tender notice detailing initiatives to develop and demonstrate artificial intelligence for various military applications in the United States.](https://www.tendersinfogulf.com/Sectorca/index?id=56&sector=Defence&page=12)
+- [Review statistics tracking Shopify apps in Singapore, highlighting performance metrics for top tools like Booster AI SEO and PageFly AI Page Builder.](https://www.shopdigest.com/shopify/apps/collections/apps-for-singapore/charts/reviews)
+- [Schedule and registration details for the virtual and on-location tracks of the ICRAAI 2026 conference on robotics and AI.](https://www.conferencealert.com/eventdetail/2155822)
+- [A video tutorial breaking down top interview questions and answers for Microsoft Copilot Studio and AI agent development in 2027.](https://www.youtube.com/watch?v=sDL_BNv6CPQ)
+- [An educational video exploring cybersecurity career opportunities and the importance of digital defense in the era of advanced AI tools.](https://www.youtube.com/watch?v=TfSFC8uFu6A)
+- [Profile of AIVOT, a firm specializing in embedding artificial intelligence across predictive analytics, NLP, and computer vision for full-stack business solutions.](https://www.aivot.in/about-us.html)
+- [Website analytics report detailing traffic rankings and AI crawler permissions for the Russian news agency Interfax.](https://www.sitemetrics.com/website/interfax.ru)
+- [A documentary exploring how researchers use X-ray tomography and machine learning tools to virtually unroll and read ancient Herculaneum scrolls.](https://m.youtube.com/watch?v=kIMP1yMOh0w)
+- [SEO and metrics overview tracking the consistent growth and platform details of the AI website synthflow.ai.](https://www.sitemetrics.com/website/synthflow.ai)
+- [Domain analytics report for bild.de detailing its page size and specific crawler restrictions in its robots.txt file.](https://www.sitemetrics.com/website/bild.de)
+- [Participant list overview for an emerging technology and business leadership summit featuring angel investors and tech advisors.](https://www.ima-india.com/ceort2019/participants.html)
+- [Traffic and ranking analysis report for adrenaline.com.br, a prominent Brazilian technology and video game news portal.](https://www.sitemetrics.com/website/adrenaline.com.br)
+- [Analysis of AI crawler permissions and web traffic metrics for the certification body Dekra.](https://www.sitemetrics.com/website/dekra-certification.de)
+- [Technical evaluation report outlining AI crawler accessibility and metadata for Sparkasse Markgräflerland.](https://www.sitemetrics.com/website/sparkasse-markgraeflerland.de)

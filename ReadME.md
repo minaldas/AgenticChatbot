@@ -3,3 +3,6 @@ uv venv
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 uv init -> to initialize the project
 uv add -r requirement.txt
+==
+to run the code
+streamlit run app.py
