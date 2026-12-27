@@ -1,3 +1,6 @@
+chat bot with news summarizer for daily , weekly and monthly
+
+
 uv venv
 .venv\Scripts\activate
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
